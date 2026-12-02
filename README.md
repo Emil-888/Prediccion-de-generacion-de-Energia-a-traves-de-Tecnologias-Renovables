@@ -41,10 +41,10 @@ Este proyecto analiza la evolución de las energías renovables en Argentina dur
 ### Visualizaciones Clave
 
 #### 1. Evolución de la Generación Eléctrica por Tecnología (2011–2020)
-![Distribución de Generación y Potencia](images/dist_gen_vs._pot)
+![Distribución de Generación y Potencia](images/dist_gen_vs._pot.png)
 
 #### 2. Relación entre Potencia Instalada (MW) y Generación (MWh)
-![Dispersión entre potencia instalada y generación eléctrica](images/rel_gen_pot)
+![Dispersión entre potencia instalada y generación eléctrica](images/rel_gen_pot.png)
 
 #### 3. Segmentación mediante Clustering (K-Means)
-![Clusters obtenidos con K-Means](images/clusters)
+![Clusters obtenidos con K-Means](images/clusters.png)
