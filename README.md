@@ -5,7 +5,7 @@
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-K--Means-F7931E?logo=scikit-learn)
 
 ## Resumen Ejecutivo
-Este proyecto analiza la evolución de las energías renovables en Argentina durante el período **2011–2020**, evaluando la relación entre la **potencia instalada (MW)** y la **generación eléctrica efectiva (MWh)** a nivel provincial y por tecnología. Para ello, combina técnicas de aprendizaje supervisado (**Regresión Lineal Simple y Multivariable**) para predecir y cuantificar la generación energética a partir de la capacidad instalada, junto con modelos de aprendizaje no supervisado (**K-Means**) para segmentar perfiles tecnológicos y detectar brechas de eficiencia operativa.
+Este proyecto analiza la evolución de las energías renovables en Argentina durante el período **2011–2020**, evaluando la relación entre la **potencia instalada (MW)** y la **generación eléctrica efectiva (MWh)** a nivel provincial y por tecnología. Para ello, combina técnicas de aprendizaje supervisado (**Regresión Lineal Simple y Multivariable**) para predecir y cuantificar la generación energética a partir de la capacidad instalada, junto con modelos de aprendizaje no supervisado (**K-Means**) para segmentar perfiles tecnológicos.
 
 ---
 
